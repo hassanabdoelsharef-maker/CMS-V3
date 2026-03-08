@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1400</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Court Management System</string>
+  </property>
+  <property name="styleSheet">
+   <string>QMainWindow {
+    background-color: #0B3C5D;
+    color: white;
+    font-family: 'Inter', Arial, sans-serif;
+}
+QWidget#sidebar {
+    background-color: #2E2E2E;
+    border-right: 2px solid #C9A227;
+}
+QWidget#mainContent {
+    background-color: #F5F7FA;
+}
+QGroupBox {
+    background-color: white;
+    border: 2px solid #C9A227;
+    border-radius: 12px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #0B3C5D;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px 0 5px;
+    color: #C9A227;
+    font-size: 18px;
+    font-weight: bold;
+}
+QLabel {
+    color: #2E2E2E;
+}
+QLabel#labelHeader {
+    color: #0B3C5D;
+    font-size: 36px;
+    font-weight: bold;
+}
+QLineEdit, QSpinBox, QCheckBox {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+    background-color: white;
+    font-size: 14px;
+}
+QLineEdit:focus, QSpinBox:focus {
+    border: 2px solid #0B3C5D;
+}
+QPushButton {
+    background-color: #0B3C5D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: bold;
+    font-size: 14px;
+}
+QPushButton:hover {
+    background-color: #0D4A6F;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+QTableWidget {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    gridline-color: #eee;
+    alternate-background-color: #F9F9F9;
+}
+QTableWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+QTableWidget::item:hover {
+    background-color: #E8F4FD;
+}
+QHeaderView::section {
+    background-color: #0B3C5D;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+QStatusBar {
+    background-color: #0B3C5D;
+    color: white;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="labelHeader">
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#d4af37;&quot;&gt;⚖️ Court Management System&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutCards">
+      <item>
+       <widget class="QGroupBox" name="groupBoxCases">
+        <property name="title">
+         <string>Total Cases</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayoutCases">
+         <item>
+          <widget class="QLabel" name="labelCasesIcon">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:36pt;&quot;&gt;📊&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="labelCasesCount">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600;&quot;&gt;150&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupBoxNormal">
+        <property name="title">
+         <string>Normal Cases</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayoutNormal">
+         <item>
+          <widget class="QLabel" name="labelNormalIcon">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:36pt;&quot;&gt;📁&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="labelNormalCount">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600;&quot;&gt;12&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupBoxUrgent">
+        <property name="title">
+         <string>Urgent Cases</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayoutUrgent">
+         <item>
+          <widget class="QLabel" name="labelUrgentIcon">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:36pt;&quot;&gt;🚨&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="labelUrgentCount">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600;&quot;&gt;320&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupBoxDate">
+        <property name="title">
+         <string>Current Date</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayoutDate">
+         <item>
+          <widget class="QLabel" name="labelDateIcon">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:36pt;&quot;&gt;📅&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="labelDate">
+           <property name="text">
+            <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600;&quot;&gt;25&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutMain">
+      <item>
+       <widget class="QGroupBox" name="groupBoxInputs">
+        <property name="title">
+         <string>Case Details</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayoutInputs">
+         <item>
+          <widget class="QLineEdit" name="txtID">
+          <property name="placeholderText">
+           <string>Case ID</string>
+          </property>
+         </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="txtTitle">
+           <property name="placeholderText">
+            <string>Case Title</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="chkUrgent">
+           <property name="text">
+            <string>Urgent Case</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayoutPriority">
+           <item>
+            <widget class="QLabel" name="label">
+             <property name="text">
+              <string>Priority (1‑10):</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QSpinBox" name="spinPriority"/>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayoutButtons">
+           <item>
+            <widget class="QPushButton" name="btnAdd">
+             <property name="text">
+              <string>＋ Add</string>
+             </property>
+           </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnNext">
+             <property name="text">
+              <string>▶ Next</string>
+             </property>
+           </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnSave">
+             <property name="text">
+              <string>💾 Save</string>
+             </property>
+           </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QTableWidget" name="tableCases">
+        <property name="columnCount">
+         <number>2</number>
+        </property>
+        <property name="alternatingRowColors">
+         <bool>true</bool>
+        </property>
+        <column>
+         <property name="text">
+          <string>Action</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Details</string>
+         </property>
+        </column>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
